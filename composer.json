@@ -1,0 +1,13 @@
+{
+    "name": "thiagogomesverissimo/moodle-block_iassign_block",
+    "description": "iAssign block for Moodle",
+    "type": "moodle-block",
+    "license": "GPL-3.0-or-later",
+    "homepage": "https://github.com/thiagogomesverissimo/moodle-block_iassign_block",
+    "require": {
+        "composer/installers": "^1.0 || ^2.0"
+    },
+    "extra": {
+        "installer-name": "iassign_block"
+    }
+}
