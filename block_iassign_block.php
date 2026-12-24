@@ -35,7 +35,6 @@ class block_iassign_block extends block_base {
   /// Initialize funcion of class.
   function init () {
     $this->title = get_string('blocktitle', 'block_iassign_block');
-    $this->blockname = get_string('pluginname', 'block_iassign_block');
     }
 
   /// Overwrite specialization function (Inheritance).

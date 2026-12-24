@@ -61,8 +61,8 @@
  */
 
 $plugin->component = 'block_iassign_block'; // Full name of the plugin (used for diagnostics)
-$plugin->release = '1.0.1'; // '2.1.88 (Build: 2016021300)';  // Human-readable version name
-$plugin->version = 2026122400;     // 2016021300;    // The current module version (Date: YYYYMMDDXX)
+$plugin->release = '1.0.2'; // '2.1.88 (Build: 2016021300)';  // Human-readable version name
+$plugin->version = 2026122401;     // 2016021300;    // The current module version (Date: YYYYMMDDXX)
 $plugin->requires = 2026100502;    // Requires this Moodle version
 $plugin->supported = [503, 503]; // Suporta Moodle 5.3
 $plugin->maturity = MATURITY_STABLE; // How stable the plugin is: MATURITY_ALPHA, MATURITY_BETA, MATURITY_RC, MATURITY_STABLE (Moodle 2.0 and above)
