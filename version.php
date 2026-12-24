@@ -1,4 +1,5 @@
 <?php
+
 /**
  * @mainpage
  * This is the iAssign (Interactive Assignment) package, an iMath free system to enrich activities in Moodle.
@@ -38,7 +39,7 @@
  * @author Patricia Alves Rodrigues <<patricnet@ig.com.br>>
  * @author Leônidas O. Brandão  <<leo@ime.usp.br>>
  *
- * @version v 2.1.16 2013/11/01
+ * @version v 2.2 2017/04/28 (v 2.1.16 2013/11/01)
  * @since 2010/09/27
  * @copyright iMatica (<a href="http://www.matematica.br">iMath</a>) - Computer Science Dep. of IME-USP (Brazil)
  *
@@ -52,8 +53,7 @@
  * 
  * @author Patricia Alves Rodrigues
  * @author Leônidas O. Brandão
- * @author Luciano Oliveira Borges
- * @version v 1.2 2013/08/27
+ * @version v 1.2 2017/04/28 (v 1.1 2016/02/13 ; v 1.0 2012/10/16)
  * @package iassign_block_version
  * @since 2012/10/10
  * @copyright iMatica (<a href="http://www.matematica.br">iMath</a>) - Computer Science Dep. of IME-USP (Brazil)
@@ -61,8 +61,8 @@
  */
 
 $plugin->component = 'block_iassign_block'; // Full name of the plugin (used for diagnostics)
-$plugin->release = '2.1.87 (Build: 2014070100)';	// Human-readable version name
-$plugin->version = 2014070100;    // The current module version (Date: YYYYMMDDXX)
+$plugin->release = '2.2 (Build: 2017042800'; // '2.1.88 (Build: 2016021300)';  // Human-readable version name
+$plugin->version = 2017042800;     // 2016021300;    // The current module version (Date: YYYYMMDDXX)
 $plugin->requires = 2012112900;    // Requires this Moodle version
-$plugin->maturity = MATURITY_STABLE;	// How stable the plugin is: MATURITY_ALPHA, MATURITY_BETA, MATURITY_RC, MATURITY_STABLE (Moodle 2.0 and above)
-$plugin->dependencies = array('mod_iassign' => 2014012100);
+$plugin->maturity = MATURITY_STABLE; // How stable the plugin is: MATURITY_ALPHA, MATURITY_BETA, MATURITY_RC, MATURITY_STABLE (Moodle 2.0 and above)
+$plugin->dependencies = array('mod_iassign' => 2016021300); // current iAssign 2017042800
